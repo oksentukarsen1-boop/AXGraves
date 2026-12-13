@@ -1,0 +1,14 @@
+name: AXGraves
+main: AXGraves\Main
+version: 1.0.0
+api: [5.0.0]
+load: POSTWORLD
+author: Copilot
+commands:
+  graves:
+    description: Показывает координаты могил
+    usage: /graves
+    permission: axgraves.command
+permissions:
+  axgraves.command:
+    default: true
